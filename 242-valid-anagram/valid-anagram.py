@@ -3,17 +3,23 @@ class Solution:
         if len(s)!=len(t):
             return False
 
-        count=[0]*26
-
-        for i,j in zip(s,t):
-            count[ord(i)-ord('a')]+=1
-            count[ord(j)-ord('a')]-=1
-
-        return all(c==0 for c in count)
+        for i in set(s):
+            if s.count(i)!= t.count(i):
+                return False
+        return True
 
 
+        # count=[0]*26
 
-        # temp1=1
+        # for i,j in zip(s,t):
+        #     count[ord(i)-ord('a')]+=1
+        #     count[ord(j)-ord('a')]-=1
+
+        # return all(c==0 for c in count)
+
+
+
+        # # temp1=1
         # temp2=1
         # for i in s:
         #     temp1+=ord(i)
