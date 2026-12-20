@@ -2,7 +2,7 @@ class Solution:
     def subArrayRanges(self, nums: list[int]) -> int:
         n=len(nums)
         temp=0
-        mon_stack=[]
+        # mon_stack=[]
 
         for i in range(n):
             curr_min=curr_max=nums[i]
