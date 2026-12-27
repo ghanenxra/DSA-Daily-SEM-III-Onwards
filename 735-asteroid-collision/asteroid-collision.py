@@ -7,11 +7,11 @@ class Solution:
 
             while len(stack)>0 and ast<0 and stack[-1]>0:
                 top=stack[-1]
-                size=-ast
+                temp=-ast
 
-                if top<size:
+                if top<temp:
                     stack.pop()
-                elif top==size:
+                elif top==temp:
                     stack.pop()
                     sleep=False
                     break
