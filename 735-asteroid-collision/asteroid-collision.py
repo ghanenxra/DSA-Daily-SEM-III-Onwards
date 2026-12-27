@@ -3,7 +3,7 @@ class Solution:
         stack=[]
 
         for ast in asteroids:
-            temp=True
+            sleep=True
 
             while len(stack)>0 and ast<0 and stack[-1]>0:
                 top=stack[-1]
@@ -13,13 +13,13 @@ class Solution:
                     stack.pop()
                 elif top==size:
                     stack.pop()
-                    temp=False
+                    sleep=False
                     break
                 else:
-                    temp=False
+                    sleep=False
                     break
 
-            if temp:
+            if sleep:
                 stack.append(ast)
 
         return stack
